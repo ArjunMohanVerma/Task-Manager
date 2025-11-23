@@ -1,0 +1,75 @@
+/* Container for each todo item */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #939090;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 8px 0;
+  list-style: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Hover effect */
+.todo-item:hover {
+  transform: translateX(3px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Todo text */
+.todo-item span {
+  flex: 1;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Input for editing mode */
+.todo-item input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Buttons styling */
+.todo-item button {
+  margin-left: 10px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Edit Button */
+.todo-item .btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Save Button */
+.todo-item .btn-success {
+  background-color: #28a745;
+  color: white;
+}
+
+/* Delete Button */
+.todo-item .btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Cancel Button */
+.todo-item .btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Completed task text */
+.todo-item span.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
